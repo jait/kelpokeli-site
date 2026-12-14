@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fi">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Kelpo keli – tietosuoja</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+	<h1>Kelpo keli – tietosuoja</h1>
+	<p class="lead">Päivitetty 14.12.2026 · <a href="#en">In English</a></p>
+
+	<p>Kelpo kelissä ei ole mainoksia, analytiikkaa, seurantaa eikä tiliä. Sovelluksen kehittäjä ei kerää sinusta henkilötietoja.</p>
+
+	<h3>Sijainti</h3>
+	<p>Jos annat luvan, sovellus käyttää likimääräistä sijaintiasi näyttääkseen sään siellä, missä olet. Sijainti pyöristetään noin kilometrin tarkkuuteen ennen yhtäkään pyyntöä, eikä sitä tallenneta puhelimesi ulkopuolelle.</p>
+
+	<h3>Säätietojen haku</h3>
+	<ul>
+		<li>Sovellus hakee ennusteet Ilmatieteen laitokselta, MET Norwaylta ja SMHI:ltä (jos olet valinnut sen). Niille lähtee vain katsomasi paikan pyöristetty sijainti.</li>
+		<li>MET Norwayn pyynnöt kulkevat Kelpo kelin palvelimen kautta. Palvelin tallentaa ennusteet välimuistiin eikä kirjaa IP-osoitteita eikä sijainteja lokiin. Siksi MET Norway ei yleensä näe IP-osoitettasi.</li>
+		<li>Sadetutka, varoitukset ja revontulitiedot haetaan aina koko Suomelle, joten Ilmatieteen laitos ei näe niistä, mitä aluetta katsot.</li>
+		<li>Kun siitepölytiedote on päällä, sovellus lataa Turun yliopiston koko maan tiedotteen enintään kerran päivässä.</li>
+		<li>Nämä palvelut näkevät IP-osoitteesi, kuten mikä tahansa verkkosivu. Tutkan taustakartta tulee Apple Mapsista, joten Apple saa katsomasi kartta-alueet.</li>
+	</ul>
+
+	<h3>Revontuli-ilmoitukset</h3>
+	<p>Jos otat revontuli-ilmoitukset käyttöön, Kelpo kelin palvelin tallentaa tämän laitteen ilmoitusosoitteen (push-tunnisteen), paikkojasi lähimmät Ilmatieteen laitoksen mittausasemat (ei itse paikkoja), valitsemasi aktiivisuustason ja ajan, jolloin sovellus viimeksi rekisteröityi. Tietoja käytetään vain ilmoitusten lähettämiseen, ja Apple välittää ilmoitukset. Kun poistat ilmoitukset käytöstä, tiedot poistetaan. Tiedot, joita sovellus ei ole uusinut 180 päivään, poistetaan.</p>
+
+	<h3>Muut tiedot</h3>
+	<p>Paikkasi, suosikkisi ja asetuksesi pysyvät puhelimessasi.</p>
+
+	<h3>Yhteystiedot</h3>
+	<p>Rekisterinpitäjä ja kehittäjä: Jari Tenhunen, <a href="mailto:jari.tenhunen@iki.fi">jari.tenhunen@iki.fi</a>. Voit kysyä tietosuojasta tai pyytää tietojesi poistamista tästä osoitteesta.</p>
+
+	<h2 id="en" lang="en">Privacy policy (English)</h2>
+	<div lang="en">
+		<p class="lead">Updated 14 December 2026</p>
+
+		<p>Kelpo keli has no ads, analytics, tracking or account. The app's developer collects no personal data about you.</p>
+
+		<h3>Location</h3>
+		<p>If you allow it, the app uses your approximate location to show the weather where you are. It is rounded to about 1 km before any request and isn't stored outside your phone.</p>
+
+		<h3>Weather requests</h3>
+		<ul>
+			<li>The app asks the Finnish Meteorological Institute (FMI), MET Norway and SMHI (if you chose it) for forecasts, sending only the rounded position of the place you view.</li>
+			<li>MET Norway requests go through Kelpo keli's server, which caches the forecasts and logs neither IP addresses nor positions. So MET Norway normally doesn't see your IP address.</li>
+			<li>Radar, warnings and northern lights readings always cover all of Finland, so FMI can't tell from them which area you view.</li>
+			<li>With the pollen report on, the app downloads the University of Turku's country-wide report at most once a day.</li>
+			<li>These services see your IP address, as any website does. The radar's base map comes from Apple Maps, so Apple receives the map areas you view.</li>
+		</ul>
+
+		<h3>Northern lights notifications</h3>
+		<p>If you turn them on, Kelpo keli's server stores this device's push token, the FMI measuring stations nearest your places (not the places themselves), the activity level you chose, and when the app last registered. It uses them only to send the notifications, which Apple delivers. Turning the notifications off deletes them, and records the app hasn't renewed in 180 days are deleted.</p>
+
+		<h3>Other data</h3>
+		<p>Your places, favourites and settings stay on your phone.</p>
+
+		<h3>Contact</h3>
+		<p>Controller and developer: Jari Tenhunen, <a href="mailto:jari.tenhunen@iki.fi">jari.tenhunen@iki.fi</a>. Write to this address with questions about privacy or to ask for your data to be deleted.</p>
+	</div>
+
+	<footer><a href="index.html">Kelpo keli</a> · <a href="support.html">Tuki · Support</a></footer>
+</main>
+</body>
+</html>
